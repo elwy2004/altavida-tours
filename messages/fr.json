@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "homeTitle": "Circuits Égypte, Jordanie & Dubaï — Alta Vida Tours",
+    "homeDescription": "Circuits privés et sur mesure en Égypte, Jordanie et à Dubaï — croisières sur le Nil, Pétra, Wadi Rum, les Pyramides et Dubaï. Planificateurs boutique, égyptologues diplômés. Propositions sous 48 h.",
+    "keywords": "voyages en Égypte, circuits en Égypte, forfait Égypte, voyages de luxe Égypte, circuits privés Égypte, vacances en Égypte, croisière sur le Nil, croisière dahabiya, visite Pyramides de Gizeh, tour Le Caire, tour Louxor et Assouan, tour Abou Simbel, Égypte et Jordanie combiné, circuits en Jordanie, forfait Jordanie, tour Pétra, tour Wadi Rum, tour mer Morte Jordanie, circuits à Dubaï, forfait Dubaï, Dubaï et Abou Dabi, safari désert Dubaï, Grande Mosquée Abou Dabi, voyages Moyen-Orient, voyages sur mesure Moyen-Orient, Alta Vida Tours, Treasure Egypt Tours & Travel"
+  },
+  "nav": {
+    "home": "Accueil",
+    "destinations": "Destinations",
+    "allDestinations": "Toutes les destinations",
+    "tourPackages": "Forfaits",
+    "allTourPackages": "Tous les forfaits",
+    "about": "À propos",
+    "contact": "Contact",
+    "planMyTrip": "Planifier mon voyage",
+    "language": "Langue",
+    "tailorMade": "Sur mesure",
+    "faq": "Questions"
+  },
+  "common": {
+    "exploreTourPackages": "Voir les forfaits",
+    "designCustomTrip": "Créer un voyage sur mesure",
+    "viewAllTourPackages": "Voir tous les forfaits",
+    "findTours": "Rechercher",
+    "destination": "Destination",
+    "duration": "Durée",
+    "anyDestination": "Toute destination",
+    "anyLength": "Toute durée",
+    "nightsShort": "1–4 nuits",
+    "nightsMid": "5–7 nuits",
+    "nightsLong": "8+ nuits",
+    "chatWhatsapp": "Discuter sur WhatsApp",
+    "days": "Jours",
+    "nights": "Nuits",
+    "privateTailorMade": "Privé et sur mesure",
+    "view": "Voir",
+    "from": "À partir",
+    "perPerson": "par personne",
+    "bookThisTour": "Réserver ce circuit",
+    "payDeposit": "Payer un acompte pour réserver",
+    "enquireWhatsapp": "ou renseignez-vous sur WhatsApp",
+    "requestProposal": "Demander une proposition",
+    "clearFilters": "Effacer les filtres",
+    "pp": "p.p.",
+    "privacyNote": "Nous utilisons vos données uniquement pour répondre à votre demande. Consultez notre <link>Politique de confidentialité</link>."
+  },
+  "home": {
+    "kicker": "Égypte · Jordanie · Dubaï",
+    "heroTitle": "Des voyages pour la",
+    "heroTitleAccent": "belle vie.",
+    "heroSubtitle": "Alta Vida crée des voyages privés et sans hâte à travers trois des terres les plus légendaires du monde — les temples d'Égypte, la cité rose de Pétra et l'horizon doré de Dubaï.",
+    "statYears": "Ans d'expertise",
+    "statCountries": "Pays phares",
+    "statPrivate": "Privé et sur mesure",
+    "introKicker": "Qui nous sommes",
+    "introTitle": "Une maison boutique forte de 20 ans d'héritage.",
+    "introBody1": "Alta Vida Tours est la maison boutique de voyages privés portée par Treasure Egypt Tours & Travel, conçue pour les voyageurs qui veulent les plus grandes merveilles de la région sans la foule, les files ni les compromis.",
+    "introBody2": "Nous nous concentrons sur trois pays que nous connaissons intimement — chaque guide, chaque hôtel et chaque coucher de soleil est choisi avec intention.",
+    "destinationsKicker": "Trois mondes",
+    "destinationsTitle": "Choisissez votre horizon.",
+    "destinationsLead": "Antique, aventureux et audacieux — chacun de nos pays est un monde à part. Visitez-en un, ou reliez les trois.",
+    "discover": "Découvrir",
+    "featuredKicker": "Voyages phares",
+    "featuredTitle": "Nos forfaits les plus appréciés.",
+    "whyKicker": "La différence Alta Vida",
+    "whyTitle": "Nous ne vendons pas des circuits. Nous composons des voyages.",
+    "ctaKicker": "Commencez à planifier",
+    "ctaTitle": "Votre voyage commence par une conversation.",
+    "ctaText": "Dites-nous où vous rêvez d'aller. Sous 48 heures, vous aurez une proposition sur mesure — sans engagement, sans modèle."
+  },
+  "trust": {
+    "years": "20+ Ans",
+    "yearsLabel": "d'expertise régionale",
+    "countries": "3 pays",
+    "countriesLabel": "que nous connaissons intimement",
+    "private": "100% Privé",
+    "privateLabel": "voyages sur mesure",
+    "support": "24 / 7",
+    "supportLabel": "assistance en voyage"
+  },
+  "tours": {
+    "heroKicker": "Forfaits",
+    "heroTitle": "Des voyages, rien que pour vous.",
+    "heroSubtitle": "Des voyages privés et guidés de plusieurs jours à travers l'Égypte, la Jordanie et Dubaï — des croisières sur le Nil et dahabiyas à Pétra, au Wadi Rum et aux tours de Dubaï. Chaque forfait est conçu sur mesure.",
+    "resultsFound": "{count, plural, one {# circuit trouvé} other {# circuits trouvés}}",
+    "noResults": "Aucun circuit ne correspond à ces filtres.",
+    "seeAll": "Voir tous les circuits",
+    "bestSellers": "Meilleures ventes",
+    "mostBooked": "Les plus réservés en {country}",
+    "countPackages": "{count} forfaits",
+    "allCountryPackages": "Tous les forfaits pour {country}",
+    "more": "{count} de plus",
+    "customTitle": "Vous voulez un itinéraire sur mesure ?",
+    "customText": "Donnez-nous vos dates et vos envies et nous adapterons l'un de ces forfaits — ou en créerons un tout nouveau — pour vous.",
+    "planCustom": "Planifier un voyage sur mesure"
+  },
+  "tourDetail": {
+    "allPackages": "Tous les forfaits",
+    "dayByDay": "Jour par jour",
+    "itinerary": "L'itinéraire",
+    "bookThisTour": "Réserver ce circuit",
+    "bookSubtitle": "Privé et sur mesure — demandez un devis personnalisé.",
+    "duration": "Durée",
+    "destination": "Destination",
+    "style": "Style",
+    "styleValue": "Privé et guidé",
+    "whatsIncluded": "Ce qui est inclus",
+    "reserveKicker": "Réservez votre place",
+    "reserveTitle": "Réserver ce circuit",
+    "reserveText": "Envoyez vos coordonnées et votre conseiller dédié confirmera la disponibilité et l'adaptera pour vous sous 48 heures.",
+    "moreTours": "Plus de forfaits",
+    "metaTitle": "{title} — Voyage de {days} jours en {country}",
+    "priceFrom": "À partir de",
+    "perPersonDouble": "par personne en chambre double",
+    "category": "Catégorie"
+  },
+  "destinationsPage": {
+    "heroKicker": "Où nous voyageons",
+    "heroTitle": "Trois mondes, un seul atelier.",
+    "heroSubtitle": "Alta Vida voyage en profondeur plutôt qu'en étendue — trois destinations que nous connaissons intimement. Découvrez-les séparément ou reliez les trois en un seul voyage sans couture.",
+    "kicker": "Les destinations",
+    "title": "Choisissez votre horizon.",
+    "lead": "Antique, aventureux et audacieux — chaque pays est un monde à part.",
+    "ctaKicker": "Un voyage, les trois",
+    "ctaTitle": "Combinez vos destinations en un seul voyage.",
+    "ctaText": "Dites-nous lesquelles de l'Égypte, la Jordanie et Dubaï vous aimeriez voir — nous concevrons un itinéraire privé, de porte à porte, qui s'enchaîne sans effort.",
+    "browse": "Voir les forfaits"
+  },
+  "destinationDetail": {
+    "allDestinations": "Toutes les destinations",
+    "view": "La vision Alta Vida",
+    "goodToKnow": "Bon à savoir",
+    "bestTime": "Meilleure période",
+    "idealTrip": "Durée idéale",
+    "style": "Style",
+    "styleValue": "Privé et sur mesure",
+    "enquireAbout": "Se renseigner sur {name}",
+    "highlightsKicker": "Ce que vous verrez",
+    "highlightsTitle": "Incontournables",
+    "galleryKicker": "La galerie",
+    "galleryTitle": "{name}, en images",
+    "toursKicker": "Prêt à réserver",
+    "toursTitle": "Forfaits en {name}",
+    "keepExploring": "Continuer à explorer"
+  },
+  "about": {
+    "heroKicker": "Notre histoire",
+    "heroTitle": "Nés en Égypte. Faits pour toute la région.",
+    "houseKicker": "La maison",
+    "houseTitle": "Un nom de confiance aux racines profondes.",
+    "houseBody1": "Alta Vida Tours est l'atelier de voyages privés porté par Treasure Egypt Tours & Travel, fort de plus de vingt ans d'expérience à guider les voyageurs au pays des pharaons et au-delà.",
+    "houseBody2": "Là où notre partenaire couvre tout le Moyen-Orient, Alta Vida fait une seule chose : composer des voyages profondément personnels à travers les trois destinations que nous aimons le plus — l'Égypte, la Jordanie et Dubaï.",
+    "houseBody3": "\"Alta Vida\" signifie la belle vie — et c'est notre promesse. Non pas l'excès, mais l'élévation : la plus belle version de chaque instant, orchestrée si simplement qu'il ne vous reste qu'à arriver.",
+    "valuesKicker": "Ce en quoi nous croyons",
+    "valuesTitle": "Quatre principes.",
+    "statsYears": "Ans d'expertise régionale",
+    "statsCountries": "Pays, connus intimement",
+    "statsSupport": "Assistance conciergerie en voyage",
+    "ctaTitle": "Composons votre voyage.",
+    "startPlanning": "Commencer à planifier",
+    "values": [
+      {
+        "title": "L'intimité plutôt que l'échelle",
+        "text": "Nous nous concentrons volontairement sur trois pays afin de les connaître mieux que quiconque."
+      },
+      {
+        "title": "L'accès plutôt que l'itinéraire",
+        "text": "Ce n'est pas la liste des sites — c'est comment, quand et avec qui vous les vivez."
+      },
+      {
+        "title": "Le soin plutôt que la transaction",
+        "text": "Un seul planificateur et une équipe locale qui traitent votre voyage aussi personnellement que vous."
+      },
+      {
+        "title": "La beauté plutôt que le bruit",
+        "text": "Un luxe discret : le bon hôtel, la bonne heure, la bonne lumière. Rien de tape-à-l'œil."
+      }
+    ],
+    "metaTitle": "À propos",
+    "metaDescription": "Alta Vida Tours est une maison de voyage privée boutique portée par Treasure Egypt Tours & Travel, spécialisée en Égypte, Jordanie et Dubaï.",
+    "teamKicker": "Notre équipe",
+    "teamTitle": "Les personnes derrière chaque voyage.",
+    "teamText": "Les planificateurs, les responsables d'exploitation et les guides locaux qui transforment un itinéraire sur papier en voyage dont on se souvient. Basés au Caire, avec des équipes sur le terrain en Égypte, en Jordanie et à Dubaï."
+  },
+  "contact": {
+    "heroKicker": "Contact",
+    "heroTitle": "Commençons.",
+    "heroSubtitle": "Partagez quelques détails et votre conseiller dédié vous répondra avec une proposition sur mesure sous 48 heures.",
+    "formTitle": "Demander une proposition",
+    "formSubtitle": "Sans engagement. Sans modèle. Juste votre voyage.",
+    "directTitle": "Parlez-nous directement",
+    "directSubtitle": "Nous répondons le plus vite sur WhatsApp.",
+    "whatsapp": "WhatsApp",
+    "reservations": "Réservations",
+    "sales": "Ventes",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "office": "Bureau",
+    "metaTitle": "Contact",
+    "metaDescription": "Planifiez votre voyage en Égypte, Jordanie ou Dubaï avec Alta Vida Tours. Joignez-nous par WhatsApp, téléphone ou email — propositions sous 48 heures."
+  },
+  "form": {
+    "fullName": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone / WhatsApp",
+    "destination": "Destination",
+    "travellers": "Voyageurs",
+    "dates": "Dates approx.",
+    "datesPlaceholder": "ex. mars 2026 / flexible",
+    "travelStyle": "Style de voyage",
+    "message": "Parlez-nous de votre voyage de rêve",
+    "messagePlaceholder": "Qu'est-ce qui rendrait ce voyage inoubliable ?",
+    "sendEnquiry": "Envoyer la demande",
+    "sending": "Envoi…",
+    "requestToBook": "Demander à réserver",
+    "successTitle": "Merci — demande reçue.",
+    "successText": "Votre conseiller dédié vous répondra sous 48 heures avec une proposition sur mesure. Pour toute urgence, écrivez-nous sur WhatsApp.",
+    "bookingSuccessTitle": "Demande de réservation reçue.",
+    "bookingSuccessText": "Merci — votre conseiller dédié vous répondra sous 48 heures pour confirmer la disponibilité et adapter {tour} pour vous.",
+    "errorGeneric": "Une erreur s'est produite. Réessayez.",
+    "errorNetwork": "Erreur réseau. Réessayez ou écrivez-nous sur WhatsApp.",
+    "whatsappFallback": "Écrivez-nous sur WhatsApp.",
+    "anythingToKnow": "Quelque chose à nous signaler ?",
+    "requestsPlaceholder": "Demandes spéciales, occasions, incontournables…",
+    "sightseeings": "Lieux que vous voulez voir",
+    "sightseeingsPlaceholder": "ex. Pyramides, temples de Louxor, Pétra, Wadi Rum, Dubai Marina…",
+    "requestProposal": "Demander une proposition sur mesure"
+  },
+  "styleOptions": {
+    "comfort": "Confort",
+    "premium": "Premium",
+    "luxury": "Luxe",
+    "ultra": "Ultra-luxe / ouvert"
+  },
+  "offer": {
+    "kicker": "Offre du mois",
+    "claim": "Profiter de l'offre du mois",
+    "code": "Code",
+    "off": "de réduction ce mois-ci"
+  },
+  "pay": {
+    "heroKicker": "Paiement sécurisé",
+    "heroTitle": "Finalisez votre réservation.",
+    "intro": "Saisissez vos coordonnées pour régler votre réservation confirmée. Si votre conseiller vous a envoyé un lien de paiement, le montant ci-dessous est déjà défini. Vous serez redirigé vers le paiement sécurisé de PayLink pour saisir votre carte.",
+    "amountDue": "Montant à payer",
+    "reference": "Référence",
+    "amountLabel": "Montant à payer ({currency})",
+    "bookingRef": "Référence de réservation",
+    "bookingRefPlaceholder": "De votre conseiller (facultatif)",
+    "paySecurely": "Payer en toute sécurité",
+    "redirecting": "Redirection vers le paiement sécurisé…",
+    "secureNote": "Les paiements sont traités en toute sécurité par PayLink. Les données de votre carte sont saisies sur le paiement hébergé par PayLink — Alta Vida ne les voit ni ne les conserve jamais.",
+    "thanksTitle": "Merci.",
+    "thanksText": "Votre paiement a été soumis. Une fois confirmé, votre conseiller vous contactera avec les détails de votre réservation et les prochaines étapes. PayLink enverra un reçu à votre e-mail.",
+    "backHome": "Retour à l'accueil",
+    "thanksHelp": "Pour toute question, contactez-nous à tout moment sur WhatsApp ou à {email}.",
+    "chatWhatsApp": "Discuter sur WhatsApp",
+    "metaTitle": "Paiement sécurisé",
+    "thanksMetaTitle": "Paiement reçu"
+  },
+  "footer": {
+    "destinations": "Destinations",
+    "company": "Entreprise",
+    "getInTouch": "Contact",
+    "aboutLink": "À propos d'Alta Vida",
+    "payBooking": "Payer une réservation",
+    "instagram": "Instagram",
+    "rights": "Tous droits réservés.",
+    "tagline": "Voyages boutique à travers l'Égypte, la Jordanie et Dubaï — conçus par des experts régionaux, navigués, conduits et guidés avec un luxe discret.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions de réservation"
+  },
+  "notFound": {
+    "kicker": "Perdu dans le désert",
+    "text": "Ce chemin ne mène nulle part — revenons sur la carte.",
+    "home": "Retour à l'accueil",
+    "browse": "Voir les forfaits"
+  },
+  "faq": {
+    "kicker": "Questions fréquentes",
+    "title": "Préparer un voyage en Égypte, Jordanie ou à Dubaï.",
+    "items": [
+      {
+        "q": "Quels pays couvre Alta Vida Tours ?",
+        "a": "Nous nous concentrons uniquement sur trois destinations — l'Égypte, la Jordanie et Dubaï (plus Abou Dabi) — pour composer des voyages avec une vraie profondeur. Les circuits multi-pays comme Égypte + Jordanie ou Égypte + Dubaï font partie des plus demandés."
+      },
+      {
+        "q": "Quelle est la meilleure période pour visiter l'Égypte, la Jordanie et Dubaï ?",
+        "a": "L'Égypte est la plus belle d'octobre à avril, quand la navigation sur le Nil est à son sommet. La Jordanie brille de mars à mai et de septembre à novembre. La saison fraîche de Dubaï court de novembre à mars. Un voyage multi-pays fin octobre, novembre, février ou mars touche les trois au meilleur moment."
+      },
+      {
+        "q": "Alta Vida Tours est-il un opérateur privé et sur mesure ?",
+        "a": "Oui — chaque itinéraire est privé et construit pour vous. Vous avez un planificateur dédié, un guide privé (un égyptologue diplômé en Égypte), des véhicules privés ou une dahabiya, et les hôtels que nous choisissons par expérience personnelle. Aucun tour en bus."
+      },
+      {
+        "q": "Proposez-vous des croisières sur le Nil et des navigations en dahabiya ?",
+        "a": "Oui. Nous exploitons des croisières sur le Nil en petit groupe entre Louxor et Assouan et des navigations privées en dahabiya de 3 à 7 nuits par Philae, Kom Ombo et Edfou — voiliers artisanaux pour une douzaine d'hôtes, comme on voyait l'Égypte il y a 150 ans."
+      },
+      {
+        "q": "Combien coûte un circuit privé en Égypte ou en Jordanie ?",
+        "a": "Chaque forfait sur le site est indiqué « à partir de » ; le chiffre réel dépend du niveau d'hôtel, de la saison et de la taille du groupe. La plupart des voyageurs dépensent 250 à 600 USD par personne et par jour. Partagez votre budget approximatif et nous bâtirons le voyage autour."
+      },
+      {
+        "q": "Comment réserver et un acompte est-il nécessaire ?",
+        "a": "Envoyez-nous une demande via le formulaire de contact ou WhatsApp ; votre planificateur répondra avec une proposition sur mesure sous 48 heures. Un acompte remboursable (à partir de 250 USD) sécurise la réservation via PayLink ; le solde se règle avec votre planificateur avant le voyage."
+      },
+      {
+        "q": "Sur quel aéroport dois-je atterrir ?",
+        "a": "Pour l'Égypte, volez au Caire (CAI). Pour la Jordanie, à Amman (AMM). Pour Dubaï, à Dubaï (DXB). Nous gérons tous les vols intérieurs, transferts et passages de frontière entre eux."
+      },
+      {
+        "q": "Faut-il un visa pour l'Égypte, la Jordanie ou les EAU ?",
+        "a": "La plupart des nationalités peuvent obtenir un visa à l'arrivée en Égypte et en Jordanie ; le Jordan Pass inclut la taxe de visa avec l'entrée à Pétra. Les visas pour les EAU dépendent de la nationalité — beaucoup sont sans visa ou à l'arrivée. Nous vous conseillons dans le détail dans le cadre de votre itinéraire."
+      }
+    ]
+  },
+  "tailorMade": {
+    "metaTitle": "Voyages sur mesure en Égypte, Jordanie et à Dubaï",
+    "metaDescription": "Chaque voyage Alta Vida est construit de zéro pour vous — hôtels, rythme, guides, dates. Un planificateur, proposition sous 48h, un voyage qui vous ressemble.",
+    "heroKicker": "Comment nous travaillons",
+    "heroTitle": "Rien de prêt-à-porter.",
+    "heroTitleAccent": "Chaque voyage, construit de zéro.",
+    "heroSubtitle": "Les itinéraires du site sont des points de départ. Dites-nous comment vous voyagez et nous composons un parcours à votre rythme — mêmes destinations, votre temps.",
+    "sectionKicker": "Le processus",
+    "sectionTitle": "De l'idée à l'arrivée en quatre étapes.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Parlez-nous de vous",
+        "text": "Un bref échange sur WhatsApp, un formulaire ou un appel de 20 minutes. Qui voyage, ce que vous avez déjà vu, ce que vous voulez ressentir."
+      },
+      {
+        "n": "02",
+        "title": "Votre proposition sous 48h",
+        "text": "Un planificateur dédié rédige un itinéraire jour par jour — hôtels, horaires, guides, transports, chaque repas qui compte. On affine jusqu'à ce que ce soit juste."
+      },
+      {
+        "n": "03",
+        "title": "On confirme et on organise",
+        "text": "Un acompte remboursable réserve votre voyage. Nos équipes locales au Caire, à Amman et à Dubaï s'occupent de chaque réservation, chauffeur, guide et surprise."
+      },
+      {
+        "n": "04",
+        "title": "Nous sommes avec vous sur place",
+        "text": "Support WhatsApp 24/7 avec votre planificateur pendant le voyage. Changez de plan, ajoutez un dîner, prolongez un jour — un message suffit."
+      }
+    ],
+    "whatKicker": "Ce que nous personnalisons",
+    "whatTitle": "Tout ce qui façonne le voyage.",
+    "items": [
+      {
+        "title": "Rythme",
+        "text": "Lent et immersif, ou soutenu. Une semaine en dahabiya ou quatre jours express — nous construisons à votre rythme."
+      },
+      {
+        "title": "Hôtels",
+        "text": "Du Four Seasons du Nil à une maison d'hôtes nubienne restaurée. Nous connaissons les directeurs ; vous avez la bonne chambre."
+      },
+      {
+        "title": "Guides privés",
+        "text": "Égyptologues pour les tombeaux, Bédouins pour le Wadi Rum, foodies locaux pour les tables cachées du Caire. La bonne personne, chaque jour."
+      },
+      {
+        "title": "Dates et saisons",
+        "text": "Nous savons quand il y a Pétra by Night, quand les dahabiyas naviguent, quand Dubaï est la plus fraîche. Vos dates, notre calendrier."
+      },
+      {
+        "title": "Accès",
+        "text": "Pyramides à l'ouverture, un temple entre deux groupes, une table de chef dans une demeure du XIXe siècle. Ce que la plupart des itinéraires ne réservent pas."
+      },
+      {
+        "title": "Options",
+        "text": "Une montgolfière à Louxor, un coucher de soleil en yacht à la Palm, un cours de cuisine à Amman — on les intègre ou on les laisse de côté."
+      }
+    ],
+    "whyKicker": "Pourquoi ça marche",
+    "whyTitle": "Un planificateur. Une région. Un voyage.",
+    "whyText": "Nous nous concentrons sur trois pays pour les connaître mieux que quiconque, et nous assignons un seul planificateur du premier message au dernier jour pour que rien n'échappe. Résultat : un voyage qui semble conçu par un ami qui vit là-bas.",
+    "ctaKicker": "Commencez la conversation",
+    "ctaTitle": "Parlez-nous de votre voyage.",
+    "ctaText": "Partagez quelques détails et votre planificateur répond sous 48 heures avec une proposition sur mesure. Pas de modèle, pas d'engagement.",
+    "ctaButton": "Demander une proposition",
+    "ctaChat": "Ou discutez sur WhatsApp",
+    "formKicker": "Demandez une proposition",
+    "formTitle": "Parlez-nous du voyage.",
+    "formSubtitle": "Partagez quelques détails et votre planificateur dédié répond sous 48 heures — pas de modèle, pas d'engagement."
+  },
+  "legal": {
+    "privacyTitle": "Politique de confidentialité",
+    "termsTitle": "Conditions de réservation",
+    "englishNote": "Cette page est disponible uniquement en anglais."
+  },
+  "consent": {
+    "text": "Nous utilisons des cookies Meta pour mesurer notre publicité. Acceptez-les ou refusez-les : le site fonctionne de la même façon.",
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "privacy": "Politique de confidentialité",
+    "settings": "Paramètres des cookies"
+  }
+}

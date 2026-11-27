@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "homeTitle": "Tours ao Egito, Jordânia e Dubai — Alta Vida Tours",
+    "homeDescription": "Tours privados e sob medida pelo Egito, Jordânia e Dubai — cruzeiros no Nilo, Petra, Wadi Rum, as Pirâmides e Dubai. Planeadores boutique, egiptólogos licenciados. Propostas em 48 h.",
+    "keywords": "viagens ao Egito, tours ao Egito, pacote Egito, viagens de luxo ao Egito, tours privados ao Egito, férias no Egito, cruzeiro no Nilo, cruzeiro dahabiya, tour Pirâmides de Gizé, tour Cairo, tour Luxor e Assuão, tour Abu Simbel, Egito e Jordânia combinado, tours à Jordânia, pacote Jordânia, tour Petra, tour Wadi Rum, tour mar Morto Jordânia, tours ao Dubai, pacote Dubai, Dubai e Abu Dhabi, safari no deserto Dubai, Grande Mesquita Abu Dhabi, viagens Médio Oriente, viagens sob medida Médio Oriente, Alta Vida Tours, Treasure Egypt Tours & Travel"
+  },
+  "nav": {
+    "home": "Início",
+    "destinations": "Destinos",
+    "allDestinations": "Todos os destinos",
+    "tourPackages": "Pacotes",
+    "allTourPackages": "Todos os pacotes",
+    "about": "Sobre",
+    "contact": "Contacto",
+    "planMyTrip": "Planear a minha viagem",
+    "language": "Idioma",
+    "tailorMade": "Sob medida",
+    "faq": "Perguntas"
+  },
+  "common": {
+    "exploreTourPackages": "Ver pacotes",
+    "designCustomTrip": "Criar uma viagem sob medida",
+    "viewAllTourPackages": "Ver todos os pacotes",
+    "findTours": "Procurar tours",
+    "destination": "Destino",
+    "duration": "Duração",
+    "anyDestination": "Qualquer destino",
+    "anyLength": "Qualquer duração",
+    "nightsShort": "1–4 noites",
+    "nightsMid": "5–7 noites",
+    "nightsLong": "8+ noites",
+    "chatWhatsapp": "Fale no WhatsApp",
+    "days": "Dias",
+    "nights": "Noites",
+    "privateTailorMade": "Privado e sob medida",
+    "view": "Ver",
+    "from": "A partir",
+    "perPerson": "por pessoa",
+    "bookThisTour": "Reservar este tour",
+    "payDeposit": "Pagar depósito para reservar",
+    "enquireWhatsapp": "ou consulte no WhatsApp",
+    "requestProposal": "Pedir proposta",
+    "clearFilters": "Limpar filtros",
+    "pp": "p.p.",
+    "privacyNote": "Usamos os seus dados apenas para responder ao seu pedido. Consulte a nossa <link>Política de privacidade</link>."
+  },
+  "home": {
+    "kicker": "Egito · Jordânia · Dubai",
+    "heroTitle": "Viagens para a",
+    "heroTitleAccent": "vida boa.",
+    "heroSubtitle": "A Alta Vida cria viagens privadas e tranquilas por três das terras mais lendárias do mundo — os templos do Egito, a cidade rosa de Petra e o horizonte dourado do Dubai.",
+    "statYears": "Anos de experiência",
+    "statCountries": "Países emblemáticos",
+    "statPrivate": "Privado e sob medida",
+    "introKicker": "Quem somos",
+    "introTitle": "Uma casa boutique com um legado de 20 anos.",
+    "introBody1": "A Alta Vida Tours é a casa boutique de viagens privadas impulsionada pela Treasure Egypt Tours & Travel, criada para viajantes que querem as grandes maravilhas da região sem multidões, filas ou compromissos.",
+    "introBody2": "Focamo-nos em três países e conhecemo-los a fundo — por isso cada guia, cada hotel e cada pôr do sol é escolhido com intenção.",
+    "destinationsKicker": "Três mundos",
+    "destinationsTitle": "Escolha o seu horizonte.",
+    "destinationsLead": "Antigo, aventureiro e audacioso — cada um dos nossos países é um mundo à parte. Viaje a um ou combine os três.",
+    "discover": "Descobrir",
+    "featuredKicker": "Viagens de destaque",
+    "featuredTitle": "Os nossos pacotes mais amados.",
+    "whyKicker": "A diferença Alta Vida",
+    "whyTitle": "Não vendemos tours. Compomos viagens.",
+    "ctaKicker": "Comece a planear",
+    "ctaTitle": "A sua viagem começa com uma conversa.",
+    "ctaText": "Diga-nos com que destino sonha. Em 48 horas terá uma proposta sob medida — sem compromisso e sem modelos."
+  },
+  "trust": {
+    "years": "20+ Anos",
+    "yearsLabel": "de experiência regional",
+    "countries": "3 países",
+    "countriesLabel": "que conhecemos a fundo",
+    "private": "100% Privado",
+    "privateLabel": "viagens sob medida",
+    "support": "24 / 7",
+    "supportLabel": "apoio durante a viagem"
+  },
+  "tours": {
+    "heroKicker": "Pacotes",
+    "heroTitle": "Viagens, feitas para si.",
+    "heroSubtitle": "Viagens privadas e guiadas de vários dias pelo Egito, Jordânia e Dubai — de cruzeiros no Nilo e dahabiyas a Petra, Wadi Rum e as torres do Dubai. Cada pacote é feito à sua medida.",
+    "resultsFound": "{count, plural, one {# tour encontrado} other {# tours encontrados}}",
+    "noResults": "Nenhum tour corresponde a esses filtros.",
+    "seeAll": "Ver todos os tours",
+    "bestSellers": "Mais vendidos",
+    "mostBooked": "Os mais reservados em {country}",
+    "countPackages": "{count} pacotes",
+    "allCountryPackages": "Todos os pacotes de {country}",
+    "more": "mais {count}",
+    "customTitle": "Quer um itinerário sob medida?",
+    "customText": "Diga-nos as suas datas e sonhos e adaptaremos qualquer um destes pacotes — ou criaremos algo totalmente novo — para si.",
+    "planCustom": "Planear uma viagem sob medida"
+  },
+  "tourDetail": {
+    "allPackages": "Todos os pacotes",
+    "dayByDay": "Dia a dia",
+    "itinerary": "O itinerário",
+    "bookThisTour": "Reservar este tour",
+    "bookSubtitle": "Privado e sob medida — consulte para um orçamento personalizado.",
+    "duration": "Duração",
+    "destination": "Destino",
+    "style": "Estilo",
+    "styleValue": "Privado e guiado",
+    "whatsIncluded": "O que inclui",
+    "reserveKicker": "Reserve o seu lugar",
+    "reserveTitle": "Reservar este tour",
+    "reserveText": "Envie os seus dados e o seu consultor dedicado confirmará a disponibilidade e adaptá-lo-á a si em 48 horas.",
+    "moreTours": "Mais pacotes",
+    "metaTitle": "{title} — Viagem de {days} dias por {country}",
+    "priceFrom": "A partir de",
+    "perPersonDouble": "por pessoa em quarto duplo",
+    "category": "Categoria"
+  },
+  "destinationsPage": {
+    "heroKicker": "Onde viajamos",
+    "heroTitle": "Três mundos, um só atelier.",
+    "heroSubtitle": "A Alta Vida viaja em profundidade e não em extensão — três destinos que conhecemos a fundo. Descubra cada um por si ou combine os três numa única viagem impecável.",
+    "kicker": "Os destinos",
+    "title": "Escolha o seu horizonte.",
+    "lead": "Antigo, aventureiro e audacioso — cada país é um mundo à parte.",
+    "ctaKicker": "Uma viagem, os três",
+    "ctaTitle": "Combine os seus destinos numa só viagem.",
+    "ctaText": "Diga-nos quais de Egito, Jordânia e Dubai gostaria de ver — criaremos um itinerário privado, porta a porta, que flui sem esforço entre eles.",
+    "browse": "Ver pacotes"
+  },
+  "destinationDetail": {
+    "allDestinations": "Todos os destinos",
+    "view": "A visão Alta Vida",
+    "goodToKnow": "Bom saber",
+    "bestTime": "Melhor época para visitar",
+    "idealTrip": "Duração ideal",
+    "style": "Estilo",
+    "styleValue": "Privado e sob medida",
+    "enquireAbout": "Consultar sobre {name}",
+    "highlightsKicker": "O que vai ver",
+    "highlightsTitle": "Imperdíveis",
+    "galleryKicker": "A galeria",
+    "galleryTitle": "{name}, em imagens",
+    "toursKicker": "Pronto para reservar",
+    "toursTitle": "Pacotes em {name}",
+    "keepExploring": "Continue a explorar"
+  },
+  "about": {
+    "heroKicker": "A nossa história",
+    "heroTitle": "Nascidos no Egito. Feitos para toda a região.",
+    "houseKicker": "A casa",
+    "houseTitle": "Um nome de confiança com raízes profundas.",
+    "houseBody1": "A Alta Vida Tours é o atelier de viagens privadas impulsionado pela Treasure Egypt Tours & Travel, com mais de duas décadas a guiar viajantes pela terra dos faraós e além.",
+    "houseBody2": "Enquanto o nosso parceiro abrange todo o Médio Oriente, a Alta Vida faz uma só coisa: compõe viagens profundamente pessoais pelos três destinos que mais amamos — Egito, Jordânia e Dubai.",
+    "houseBody3": "\"Alta Vida\" significa a vida boa — e essa é a nossa promessa. Não excesso, mas elevação: a melhor versão de cada momento, organizada com tal facilidade que só tem de chegar.",
+    "valuesKicker": "No que acreditamos",
+    "valuesTitle": "Quatro princípios.",
+    "statsYears": "Anos de experiência regional",
+    "statsCountries": "Países, conhecidos a fundo",
+    "statsSupport": "Apoio de concierge em viagem",
+    "ctaTitle": "Vamos compor a sua viagem.",
+    "startPlanning": "Começar a planear",
+    "values": [
+      {
+        "title": "Proximidade acima de escala",
+        "text": "Concentramo-nos deliberadamente em três países para os conhecer melhor do que ninguém."
+      },
+      {
+        "title": "Acesso acima de itinerário",
+        "text": "Não é a lista de lugares — é como, quando e com quem os vive."
+      },
+      {
+        "title": "Cuidado acima de transação",
+        "text": "Tem um único planeador e uma equipa local que tratam a sua viagem tão pessoalmente como você."
+      },
+      {
+        "title": "Beleza acima de ruído",
+        "text": "Luxo discreto: o hotel certo, a hora certa, a luz certa. Nada espalhafatoso."
+      }
+    ],
+    "metaTitle": "Sobre nós",
+    "metaDescription": "A Alta Vida Tours é uma casa boutique de viagens privadas, com o apoio da Treasure Egypt Tours & Travel, especializada em Egito, Jordânia e Dubai.",
+    "teamKicker": "A nossa equipa",
+    "teamTitle": "As pessoas por trás de cada viagem.",
+    "teamText": "Os planeadores, gestores de operações e guias locais que transformam um itinerário no papel numa viagem que se recorda. Com sede no Cairo e equipas no terreno no Egito, Jordânia e Dubai."
+  },
+  "contact": {
+    "heroKicker": "Contacto",
+    "heroTitle": "Vamos começar.",
+    "heroSubtitle": "Partilhe alguns dados e o seu consultor dedicado responderá com uma proposta sob medida em 48 horas.",
+    "formTitle": "Pedir proposta",
+    "formSubtitle": "Sem compromisso. Sem modelos. Apenas a sua viagem.",
+    "directTitle": "Fale connosco",
+    "directSubtitle": "Respondemos mais rápido no WhatsApp.",
+    "whatsapp": "WhatsApp",
+    "reservations": "Reservas",
+    "sales": "Vendas",
+    "phone": "Telefone",
+    "email": "Email",
+    "office": "Escritório",
+    "metaTitle": "Contacto",
+    "metaDescription": "Planeie a sua viagem ao Egito, Jordânia ou Dubai com a Alta Vida Tours. Fale connosco por WhatsApp, telefone ou email — propostas em 48 horas."
+  },
+  "form": {
+    "fullName": "Nome completo",
+    "email": "Email",
+    "phone": "Telefone / WhatsApp",
+    "destination": "Destino",
+    "travellers": "Viajantes",
+    "dates": "Datas aprox.",
+    "datesPlaceholder": "ex.: março 2026 / flexível",
+    "travelStyle": "Estilo de viagem",
+    "message": "Fale-nos da sua viagem de sonho",
+    "messagePlaceholder": "O que tornaria esta viagem inesquecível?",
+    "sendEnquiry": "Enviar pedido",
+    "sending": "A enviar…",
+    "requestToBook": "Pedir reserva",
+    "successTitle": "Obrigado — pedido recebido.",
+    "successText": "O seu consultor dedicado responderá em 48 horas com uma proposta sob medida. Para algo urgente, escreva-nos no WhatsApp.",
+    "bookingSuccessTitle": "Pedido de reserva recebido.",
+    "bookingSuccessText": "Obrigado — o seu consultor dedicado responderá em 48 horas para confirmar a disponibilidade e adaptar {tour} a si.",
+    "errorGeneric": "Algo correu mal. Tente novamente.",
+    "errorNetwork": "Erro de rede. Tente novamente ou escreva-nos no WhatsApp.",
+    "whatsappFallback": "Escreva-nos no WhatsApp.",
+    "anythingToKnow": "Algo que devamos saber?",
+    "requestsPlaceholder": "Pedidos especiais, ocasiões, imperdíveis…",
+    "sightseeings": "Locais que quer visitar",
+    "sightseeingsPlaceholder": "ex. Pirâmides, templos de Luxor, Petra, Wadi Rum, Dubai Marina…",
+    "requestProposal": "Pedir proposta sob medida"
+  },
+  "styleOptions": {
+    "comfort": "Conforto",
+    "premium": "Premium",
+    "luxury": "Luxo",
+    "ultra": "Ultraluxo / aberto"
+  },
+  "offer": {
+    "kicker": "Oferta do mês",
+    "claim": "Aproveitar a oferta do mês",
+    "code": "Código",
+    "off": "de desconto este mês"
+  },
+  "pay": {
+    "heroKicker": "Pagamento seguro",
+    "heroTitle": "Conclua a sua reserva.",
+    "intro": "Introduza os seus dados para pagar a sua reserva confirmada. Se o seu consultor lhe enviou um link de pagamento, o valor abaixo já está definido. Será encaminhado para o pagamento seguro da PayLink para introduzir o seu cartão.",
+    "amountDue": "Valor a pagar",
+    "reference": "Referência",
+    "amountLabel": "Valor a pagar ({currency})",
+    "bookingRef": "Referência da reserva",
+    "bookingRefPlaceholder": "Do seu consultor (opcional)",
+    "paySecurely": "Pagar em segurança",
+    "redirecting": "A redirecionar para o pagamento seguro…",
+    "secureNote": "Os pagamentos são processados em segurança pela PayLink. Os dados do seu cartão são introduzidos no pagamento alojado da PayLink — a Alta Vida nunca os vê nem armazena.",
+    "thanksTitle": "Obrigado.",
+    "thanksText": "O seu pagamento foi enviado. Assim que for confirmado, o seu consultor entrará em contacto com os detalhes da reserva e os próximos passos. A PayLink enviará um recibo para o seu email.",
+    "backHome": "Voltar ao início",
+    "thanksHelp": "Se tiver alguma questão, fale connosco a qualquer momento pelo WhatsApp ou em {email}.",
+    "chatWhatsApp": "Falar no WhatsApp",
+    "metaTitle": "Pagamento seguro",
+    "thanksMetaTitle": "Pagamento recebido"
+  },
+  "footer": {
+    "destinations": "Destinos",
+    "company": "Empresa",
+    "getInTouch": "Contacto",
+    "aboutLink": "Sobre a Alta Vida",
+    "payBooking": "Pagar uma reserva",
+    "instagram": "Instagram",
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Viagens boutique pelo Egito, Jordânia e Dubai — criadas por especialistas regionais, navegadas, conduzidas e guiadas com luxo discreto.",
+    "privacy": "Política de privacidade",
+    "terms": "Condições de reserva"
+  },
+  "notFound": {
+    "kicker": "Perdido no deserto",
+    "text": "Este caminho não leva a lado nenhum — vamos voltar ao mapa.",
+    "home": "Voltar ao início",
+    "browse": "Ver pacotes"
+  },
+  "faq": {
+    "kicker": "Perguntas frequentes",
+    "title": "Planear uma viagem ao Egito, Jordânia ou Dubai.",
+    "items": [
+      {
+        "q": "Que países cobre a Alta Vida Tours?",
+        "a": "Concentramo-nos apenas em três destinos — Egito, Jordânia e Dubai (mais Abu Dhabi) — para podermos compor viagens com verdadeira profundidade. As rotas multipaís, como Egito + Jordânia ou Egito + Dubai, estão entre as mais procuradas."
+      },
+      {
+        "q": "Qual é a melhor altura para visitar Egito, Jordânia e Dubai?",
+        "a": "O Egito é mais agradável de outubro a abril, com a navegação no Nilo no seu melhor. A Jordânia é ideal de março a maio e de setembro a novembro. A época fresca de Dubai vai de novembro a março. Uma viagem multipaís no fim de outubro, novembro, fevereiro ou março apanha os três no seu melhor."
+      },
+      {
+        "q": "A Alta Vida Tours é um operador privado e sob medida?",
+        "a": "Sim — cada itinerário é privado e feito para si. Terá um planeador dedicado, um guia privado (um egiptólogo licenciado no Egito), veículos privados ou dahabiya, e os hotéis que escolhemos por experiência pessoal. Nada de tours de autocarro."
+      },
+      {
+        "q": "Oferecem cruzeiros no Nilo e navegações em dahabiya?",
+        "a": "Sim. Operamos cruzeiros em pequeno grupo pelo Nilo entre Luxor e Assuão e navegações privadas em dahabiya de 3 a 7 noites por Philae, Kom Ombo e Edfu — veleiros artesanais para uma dúzia de hóspedes, como o Egito se via há 150 anos."
+      },
+      {
+        "q": "Quanto custa um tour privado pelo Egito ou pela Jordânia?",
+        "a": "Cada pacote no site é apresentado \"a partir de\"; o valor real depende do nível de hotel, época e tamanho do grupo. A maioria dos hóspedes gasta 250 a 600 USD por pessoa por dia. Partilhe o seu orçamento aproximado e construímos a viagem em torno dele."
+      },
+      {
+        "q": "Como reservar e é necessário depósito?",
+        "a": "Envie-nos um pedido pelo formulário de contacto ou WhatsApp; o seu planeador responderá com uma proposta personalizada em 48 horas. Um depósito reembolsável (a partir de 250 USD) garante a reserva via PayLink; o remanescente é liquidado com o seu planeador antes da viagem."
+      },
+      {
+        "q": "Para que aeroporto devo voar?",
+        "a": "Para o Egito, voe para o Cairo (CAI). Para a Jordânia, para Amã (AMM). Para o Dubai, para o Dubai (DXB). Tratamos de todos os voos internos, transfers e passagens de fronteira entre eles."
+      },
+      {
+        "q": "Preciso de visto para o Egito, Jordânia ou EAU?",
+        "a": "A maioria das nacionalidades pode obter visto à chegada no Egito e na Jordânia; o Jordan Pass inclui a taxa de visto com a entrada em Petra. Os vistos para os EAU dependem da nacionalidade — muitos são sem visto ou à chegada. Aconselhamo-lo em detalhe como parte do seu itinerário."
+      }
+    ]
+  },
+  "tailorMade": {
+    "metaTitle": "Viagens sob medida ao Egito, Jordânia e Dubai",
+    "metaDescription": "Cada viagem Alta Vida é criada do zero para si — hotéis, ritmo, guias, datas. Um planeador, proposta em 48h e uma viagem que encaixa consigo.",
+    "heroKicker": "Como trabalhamos",
+    "heroTitle": "Nada de catálogo.",
+    "heroTitleAccent": "Cada viagem, construída do zero.",
+    "heroSubtitle": "Os itinerários deste site são pontos de partida. Diga-nos como viaja e compomos um percurso ao seu ritmo — os mesmos destinos, o seu tempo.",
+    "sectionKicker": "O processo",
+    "sectionTitle": "Da ideia à chegada em quatro passos.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Fale-nos de si",
+        "text": "Uma breve conversa pelo WhatsApp, um formulário ou uma chamada de 20 minutos. Quem viaja, o que já viram, o que querem sentir."
+      },
+      {
+        "n": "02",
+        "title": "A sua proposta em 48 horas",
+        "text": "Um planeador dedicado escreve um itinerário dia a dia — hotéis, horários, guias, transportes, cada refeição que conta. Refinamos até estar certo."
+      },
+      {
+        "n": "03",
+        "title": "Confirmamos e organizamos",
+        "text": "Um depósito reembolsável reserva a sua viagem. As nossas equipas locais no Cairo, Amã e Dubai tratam de cada reserva, motorista, guia e surpresa."
+      },
+      {
+        "n": "04",
+        "title": "Estamos consigo no terreno",
+        "text": "Apoio 24/7 por WhatsApp com o seu planeador durante a viagem. Mude planos, acrescente um jantar, prolongue um dia — uma mensagem basta."
+      }
+    ],
+    "whatKicker": "O que personalizamos",
+    "whatTitle": "Tudo o que molda a viagem.",
+    "items": [
+      {
+        "title": "Ritmo",
+        "text": "Lento e imersivo, ou a bom andamento. Uma semana em dahabiya ou quatro dias expresso — construímos ao seu ritmo."
+      },
+      {
+        "title": "Hotéis",
+        "text": "Do Four Seasons do Nilo a uma pensão núbia restaurada. Conhecemos os diretores; tem o quarto certo."
+      },
+      {
+        "title": "Guias privados",
+        "text": "Egiptólogos para os túmulos, beduínos para Wadi Rum, foodies locais para as mesas escondidas do Cairo. A pessoa certa, todos os dias."
+      },
+      {
+        "title": "Datas e épocas",
+        "text": "Sabemos quando há Petra by Night, quando navegam as dahabiyas, quando Dubai está mais fresca. As suas datas, o nosso calendário."
+      },
+      {
+        "title": "Acessos",
+        "text": "Pirâmides à abertura, um templo entre grupos, uma mesa do chef numa mansão do século XIX. O que a maioria dos itinerários não reserva."
+      },
+      {
+        "title": "Extras",
+        "text": "Um balão de ar quente em Luxor, um pôr-do-sol em iate na Palm, uma aula de culinária em Amã — incluem-se ou deixam-se de fora."
+      }
+    ],
+    "whyKicker": "Porque funciona",
+    "whyTitle": "Um planeador. Uma região. Uma viagem.",
+    "whyText": "Concentramo-nos em três países para os conhecer melhor do que ninguém, e atribuímos um planeador desde a primeira mensagem até ao último dia para que nada escape. O resultado é uma viagem que parece feita por um amigo que lá vive.",
+    "ctaKicker": "Comece a conversa",
+    "ctaTitle": "Fale-nos da sua viagem.",
+    "ctaText": "Partilhe alguns detalhes e o seu planeador responde em 48 horas com uma proposta sob medida. Sem modelos, sem compromisso.",
+    "ctaButton": "Pedir proposta",
+    "ctaChat": "Ou fale no WhatsApp",
+    "formKicker": "Peça uma proposta",
+    "formTitle": "Fale-nos da viagem.",
+    "formSubtitle": "Partilhe alguns detalhes e o seu planeador dedicado responde em 48 horas — sem modelos, sem compromisso."
+  },
+  "legal": {
+    "privacyTitle": "Política de privacidade",
+    "termsTitle": "Condições de reserva",
+    "englishNote": "Esta página está disponível apenas em inglês."
+  },
+  "consent": {
+    "text": "Usamos cookies da Meta para medir a nossa publicidade. Aceite ou recuse: o site funciona da mesma forma.",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "privacy": "Política de privacidade",
+    "settings": "Definições de cookies"
+  }
+}
